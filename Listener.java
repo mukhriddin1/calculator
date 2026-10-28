@@ -53,7 +53,7 @@ class Listener implements ActionListener {
             temp=temp+0;
             calc.pole.setText(temp);
         }
-        if (cmd.equals(".")){
+        if (cmd.equals(",")){
             temp=temp+".";
             calc.pole.setText(temp);
         }
