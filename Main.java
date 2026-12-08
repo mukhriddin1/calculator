@@ -1,3 +1,4 @@
 void main() {
+    new Controller();
 }
 
